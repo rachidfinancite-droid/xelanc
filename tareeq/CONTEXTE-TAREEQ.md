@@ -21,3 +21,13 @@
 ## Fichiers
 - `convention-collaboration-tareeq-advisory.md/.docx` : modèle type (champs [●]).
 - `convention-tareeq-minka-mbodiene.md/.docx` : version à signer avec Minka + fiche affaire 001.
+
+## Décisions du 7 décembre 2026 (projet n° 2 de la convention Minka)
+
+- Le signataire est **XELANC FZCO** (Dubaï), qui agit sous la marque Tareeq Advisory et est représentée par Rachid ELMAATAOUI.
+- La Part Réseau est **fixe** pour chaque niveau : 1 Apporteur 10 %, 2 Apporteur de relation 25 %, 3 Co-conseil 50 %, 4 Partenaire exécutant 70 %. Elle est la même pour tous les adhérents, certifiés ou non.
+- Au niveau 4, Tareeq garde le Contrat Client. Elle pilote, valide et appuie la mission, et elle est présente aux moments clés (lancement, présentation aux financeurs, négociation, signature). Le partenaire réalise les travaux.
+- L'affaire est déclarée sur l'espace adhérent. Tareeq vérifie sous 24 h et accepte, reclasse ou rejette l'affaire.
+- Chaque affaire fait l'objet de son propre Contrat de Mission.
+- La rétrocession est payée le jour même où Tareeq encaisse le paiement du client.
+- Le script `build_html.py` régénère la page HTML de relecture à partir du Markdown.

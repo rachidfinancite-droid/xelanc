@@ -38,9 +38,10 @@ th,td{{border:1px solid #D8CBBC;padding:5px 6px;vertical-align:top}} th{{backgro
 hr{{border:0;border-top:1px solid #E2CDBD;margin:14px 0}}
 .fill{{display:inline-block;min-width:34mm;border-bottom:1px dotted #555;height:1em;vertical-align:baseline}}
 .pb{{break-after:page}}
+.top{{border-top:2px solid #C9612A;margin:4px 0 22px}}
 p,li{{orphans:3;widows:3}}
 </style></head><body>
-<div class="cover">{TQ}<span class="amp">&amp;</span>{MK}</div>
+<div class="top"></div>
 <h1>CONVENTION-CADRE DE COLLABORATION<br>ET DE PARTAGE D'HONORAIRES</h1>
 <div class="sub">XELANC FZCO (Tareeq Advisory) — Minka Advisory · Réseau Tareeq Africa Bridge</div>
 {body}</body></html>'''

@@ -107,15 +107,9 @@ Le niveau retenu suppose que le Partenaire accomplisse effectivement les tâches
 
 ## ARTICLE 5 — CONTRAT CLIENT ET CONDUITE DE LA MISSION
 
-5.1 **Signature du Contrat Client.** Sauf pour le niveau 4, la Fiche Affaire retient l'une des deux formules suivantes :
+5.1 **Signature du Contrat Client.** Sauf pour le niveau 4, le Contrat Client est conclu entre le Client et **Tariq Advisory seul**. Le Partenaire n'est pas partie au Contrat Client. Sa collaboration avec Tariq Advisory est régie exclusivement par la présente convention et la Fiche Affaire. Avec l'accord du Client, le Partenaire peut être nommé dans le Contrat Client ou dans la proposition comme membre de l'équipe de mission, avec son rôle. Tariq Advisory facture le Client et encaisse seul la totalité des honoraires, puis les répartit selon les articles 6 et 8. Le Partenaire ne facture pas le Client et ne perçoit aucune somme de sa part.
 
-a) **Tariq Advisory signataire unique** : le Contrat Client est conclu entre le Client et Tariq Advisory. Le Partenaire est nommé dans le Contrat Client comme membre de l'équipe de mission, avec son rôle ;
-
-b) **Groupement avec Tariq Advisory mandataire** : le Contrat Client est signé par Tariq Advisory, en qualité de mandataire (chef de file) du groupement, et par le Partenaire, en qualité de co-traitant. Le Contrat Client décrit les prestations de chacun et stipule que l'intégralité des honoraires est facturée par le mandataire et payée sur son seul compte, au nom et pour le compte du groupement.
-
-Dans les deux formules, Tariq Advisory facture le Client et encaisse seul la totalité des honoraires, puis les répartit selon l'article 6 et l'article 8. Le Partenaire ne facture pas le Client et ne perçoit aucune somme de sa part.
-
-5.1 bis **Pouvoirs.** Le Partenaire ne peut ni engager Tariq Advisory, ni négocier ou percevoir des honoraires auprès du Client, ni signer un document au nom de Tariq Advisory ou du groupement, sans mandat écrit et préalable.
+5.1 bis **Pouvoirs.** Le Partenaire ne peut ni engager Tariq Advisory, ni négocier ou percevoir des honoraires auprès du Client, ni signer un document au nom de Tariq Advisory, sans mandat écrit et préalable.
 
 5.2 **Pilotage.** Tariq Advisory pilote la mission, garantit la qualité des livrables et reste seul responsable de leur contenu à l'égard du Client et des Financeurs.
 
@@ -213,7 +207,7 @@ b) de solliciter directement les Financeurs, partenaires et contacts introduits 
 
 ## ARTICLE 12 — RÉFÉRENCES, VISIBILITÉ ET APPARTENANCE AU RÉSEAU
 
-12.1 **Principe.** Les Parties reconnaissent que le Partenaire développe son propre cabinet et a un intérêt légitime à faire valoir les missions auxquelles il a contribué. Que le Contrat Client soit signé par Tariq Advisory seul ou en groupement, le Partenaire bénéficie des droits de référence prévus au présent article.
+12.1 **Principe.** Les Parties reconnaissent que le Partenaire développe son propre cabinet et a un intérêt légitime à faire valoir les missions auxquelles il a contribué. Bien que le Contrat Client soit signé par Tariq Advisory seul, le Partenaire bénéficie des droits de référence prévus au présent article.
 
 12.2 **Droit de citer la mission.** Pour toute Affaire de niveau 2, 3 ou 4 menée à son terme, le Partenaire peut citer l'Affaire dans ses références professionnelles (site internet, plaquette, réseaux sociaux, réponses à appels d'offres, dossiers de candidature), en décrivant fidèlement son rôle selon la formulation fixée dans la Fiche Affaire. À titre indicatif :
 
@@ -332,7 +326,7 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 
 **4. Niveau de collaboration** : **Niveau 3 — Co-conseil**, avec application des conditions préférentielles Advisory Accelerator (article 3.2).
 
-**4 bis. Signature du Contrat Client (article 5.1)** : [☐ Tariq Advisory signataire unique, Partenaire nommé dans l'équipe de mission / ☐ Groupement : Tariq Advisory mandataire, [Cabinet du Partenaire] co-traitant]. Dans les deux cas, facturation et encaissement par Tariq Advisory seul.
+**4 bis. Contrat Client** : signé par Tariq Advisory seul. Le Partenaire figure dans l'équipe de mission présentée au Client : [☐ Oui / ☐ Non].
 
 **5. Répartition des tâches**
 

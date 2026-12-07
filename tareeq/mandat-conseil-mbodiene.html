@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandat de conseil – Mbodiène</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* VOICE: formal contract, calm and exact, same letterhead as the Mbodiène NDA
+   IDEA: an A4 sheet on Tareeq stone paper, ready to be signed
+   PICTURE: the letterhead and the split-of-fees table of the deal sheet
+   COLOUR and TYPE: navy ink #0E2139, terracotta #C9612A, stone ground; Marcellus + Mulish
+   LAYOUT: one centred sheet, section links row, tables that stack on phones */
+:root{color-scheme:light dark;--ground:light-dark(#E9E3D8,#0A1828);--paper:light-dark(#fff,#13263D);--ink:light-dark(#0E2139,#EDE6DA);--text:light-dark(#26303B,#D5DCE4);--acc:light-dark(#C9612A,#F08A4E);--mut:light-dark(#6B6459,#A3ACB8);--line:light-dark(#D6CEC1,#2B4462);--blank:light-dark(#FBEFE6,#2A3348);--disp:Marcellus,"Times New Roman",serif;--body:Mulish,system-ui,-apple-system,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.6 var(--body);padding:24px max(12px,3vw) 48px;overflow-x:clip}
+.sheet{max-width:820px;margin:0 auto;background:var(--paper);padding:40px clamp(18px,6vw,64px) 36px;box-shadow:0 1px 3px rgba(14,33,57,.08),0 12px 40px rgba(14,33,57,.10)}
+.lh{border-bottom:2px solid var(--acc);padding-bottom:10px;margin-bottom:22px}
+.wm{font-family:var(--disp);font-size:28px;letter-spacing:.18em;color:var(--ink)}.wm span{color:var(--acc)}
+.tag{font-size:13px;color:var(--mut);margin-top:2px}
+h1.t{font-family:var(--disp);font-weight:400;font-size:clamp(21px,3.4vw,28px);line-height:1.2;letter-spacing:.06em;color:var(--ink);text-align:center;margin:8px 0 4px;text-wrap:balance}
+.sub{text-align:center;color:var(--acc);font-weight:600;margin:0}.conf{text-align:center;font-style:italic;color:var(--mut);font-size:14px;margin:4px 0 18px}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:0 0 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+nav.scroll a{flex:none;font-size:13px;color:var(--ink);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:3px}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--acc);color:var(--acc);outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+h2{font-size:16px;font-weight:700;letter-spacing:.03em;color:var(--ink);margin:30px 0 8px;padding-top:4px}
+h2[id^=ann]{font-family:var(--disp);font-weight:400;font-size:20px;border-top:2px solid var(--acc);padding-top:18px;margin-top:40px}
+h3{font-size:15px;color:var(--ink);margin:18px 0 6px}
+p,li{text-align:justify;hyphens:auto}p{margin:0 0 10px}
+hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+strong{color:var(--ink)}
+.blank{background:var(--blank);color:var(--mut);border-radius:2px;padding:0 3px;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:light-dark(#F4EFE7,#1A3150);color:var(--ink);font-weight:700}
+.foot{border-top:1px solid var(--acc);margin-top:34px;padding-top:10px;text-align:center;font-size:13px;color:var(--mut)}.foot b{color:var(--ink);letter-spacing:.08em}
+.draft{text-align:center;font-size:13px;color:var(--mut);margin:0 0 6px}
+@media(max-width:600px){body{padding:0}.sheet{padding:24px 16px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--ink)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<div class="sheet">
+<header class="lh"><div class="wm">TAREEQ <span>ADVISORY</span></div><div class="tag">Fusions &amp; Acquisitions · Levée de fonds · Conseil stratégique · Conseil financier</div></header>
+<p class="draft">Projet n° 1 soumis à validation — les champs surlignés <span class="blank">[●]</span> restent à compléter</p>
+<h1 class="t">MANDAT DE CONSEIL — PÔLE HOSPITALIER DE MBODIÈNE</h1>
+<p class="sub">XELANC FZCO (Tareeq Advisory) — Promoteur du Projet · Structuration et levée de fonds</p>
+<p class="conf">Strictement confidentiel</p>
+<nav class="scroll" aria-label="Sections"><a href="#art1" title="ARTICLE 1 — DÉFINITIONS">Art. 1</a><a href="#art2" title="ARTICLE 2 — OBJET DE LA MISSION">Art. 2</a><a href="#art3" title="ARTICLE 3 — PRESTATIONS DU CABINET CONSEIL">Art. 3</a><a href="#art4" title="ARTICLE 4 — LIVRABLES">Art. 4</a><a href="#art5" title="ARTICLE 5 — ÉQUIPE DE MISSION">Art. 5</a><a href="#art6" title="ARTICLE 6 — RÉMUNÉRATION">Art. 6</a><a href="#art7" title="ARTICLE 7 — FRAIS">Art. 7</a><a href="#art8" title="ARTICLE 8 — OBLIGATIONS DU CLIENT ET INFORMATIONS">Art. 8</a><a href="#art9" title="ARTICLE 9 — NON-CONTOURNEMENT ET DROIT DE SUITE">Art. 9</a><a href="#art10" title="ARTICLE 10 — CONFIDENTIALITÉ">Art. 10</a><a href="#art11" title="ARTICLE 11 — RÉFÉRENCES ET COMMUNICATION">Art. 11</a><a href="#art12" title="ARTICLE 12 — RESPONSABILITÉ ET INDEMNISATION">Art. 12</a><a href="#art13" title="ARTICLE 13 — CONFORMITÉ">Art. 13</a><a href="#art14" title="ARTICLE 14 — DURÉE ET RÉSILIATION">Art. 14</a><a href="#art15" title="ARTICLE 15 — DROIT APPLICABLE ET RÈGLEMENT DES LITIGES">Art. 15</a><a href="#art16" title="ARTICLE 16 — DISPOSITIONS DIVERSES">Art. 16</a></nav>
+<p><strong>Référence :</strong> TQ-MC-001/2026 — Pôle hospitalier de Mbodiène<br />
+<strong>Version :</strong> projet n° 1 du <span class="blank">[●]</span> décembre 2026</p>
+<hr />
+<h2>ENTRE LES SOUSSIGNÉS</h2>
+<p><strong>M. <span class="blank">[●]</span></strong>, de nationalité <span class="blank">[●]</span>, titulaire de <span class="blank">[la carte d’identité / du passeport]</span> n° <span class="blank">[●]</span>, demeurant à <span class="blank">[●]</span>, promoteur du projet de pôle hospitalier de Mbodiène, agissant tant en son nom personnel qu’au nom et pour le compte de la société <strong><span class="blank">[●]</span></strong>, <span class="blank">[forme sociale]</span> au capital de <span class="blank">[●]</span> FCFA, immatriculée au RCCM de <span class="blank">[●]</span> sous le n° <span class="blank">[●]</span>, NINEA <span class="blank">[●]</span>, dont le siège est situé <span class="blank">[●]</span>, dont il est le <span class="blank">[●]</span>, ainsi que de toute société qu’il constituera ou contrôlera pour porter le Projet,</p>
+<p>ci-après dénommé <strong>« le Client »</strong>,</p>
+<p><strong>D’UNE PART,</strong></p>
+<p><strong>ET</strong></p>
+<p><strong>XELANC FZCO</strong>, société de droit émirien (Free Zone Company), titulaire de la licence n° <span class="blank">[●]</span>, dont le siège est situé Dubai Silicon Oasis, DSO IFZA, IFZA Properties, Dubaï, Émirats arabes unis, agissant sous sa marque commerciale <strong>TAREEQ ADVISORY</strong>, représentée par <strong>M. Rachid ELMAATAOUI</strong>, en sa qualité de <span class="blank">[●]</span>, dûment habilité,</p>
+<p>ci-après dénommée <strong>« le Cabinet Conseil »</strong> ou <strong>« Tareeq Advisory »</strong>,</p>
+<p><strong>D’AUTRE PART,</strong></p>
+<p>ci-après dénommés ensemble <strong>« les Parties »</strong>.</p>
+<hr />
+<h2>PRÉAMBULE</h2>
+<p>A. Le Client porte un projet de pôle hospitalier privé à vocation de tourisme médical, implanté à Mbodiène (Petite Côte, région de Thiès, Sénégal), sur un terrain d’environ huit (8) hectares attribué par la Société d’Aménagement et de Promotion des Côtes et Zones Touristiques du Sénégal (SAPCO). Le programme comprend notamment un hôpital général d’environ cent vingt (120) lits, des centres de soins spécialisés, un hôtel de catégorie quatre étoiles, des appartements médicalisés et les aménagements associés (ci-après <strong>« le Projet »</strong>).</p>
+<p>B. Le Client a sollicité le Cabinet Conseil pour l’assister et lui apporter un conseil financier et stratégique en vue de structurer le Projet, d’en établir la faisabilité et de réaliser la levée des financements en fonds propres et en dette nécessaires à sa réalisation.</p>
+<p>C. Les Parties ont signé, avec Minka Advisory, partenaire local du Cabinet Conseil, un accord de confidentialité réciproque en date du <span class="blank">[●]</span> (ci-après <strong>« l’Accord de Confidentialité »</strong>), dont l’article 10 renvoie la rémunération de la mission à une convention distincte, objet du présent mandat.</p>
+<p>D. Le Cabinet Conseil dispose d’une expérience et d’une expertise reconnues en conseil financier, en montage de projets, en levée de fonds propres et de dette et en relations avec les banques, les bailleurs de fonds et les investisseurs, en Afrique, au Moyen-Orient et à l’international.</p>
+<p><strong>CECI EXPOSÉ, IL A ÉTÉ CONVENU CE QUI SUIT :</strong></p>
+<hr />
+<h2 id="art1">ARTICLE 1 — DÉFINITIONS</h2>
+<p>Dans le présent mandat, les termes suivants ont le sens qui leur est donné ci-dessous :</p>
+<ul>
+<li><strong>« Mission »</strong> : l’ensemble des prestations décrites à l’article 3.</li>
+<li><strong>« Levée de Financement »</strong> : toute opération initiée, préparée ou conduite par le Cabinet Conseil, ou à laquelle il a contribué, au terme de laquelle un Financeur apporte ou s’engage à apporter au Projet, au Client ou à la Société de Projet, directement ou indirectement, immédiatement ou à terme, en une ou plusieurs fois, un financement sous quelque forme que ce soit, notamment : apport en capital ou prise de participation ; quasi-fonds propres (comptes courants d’associés bloqués, obligations convertibles, dette subordonnée ou mezzanine) ; prêts bancaires à court, moyen ou long terme ; financement de projet ; financement islamique ; crédit-bail ; crédit fournisseur ou crédit-acheteur ; garantie ; subvention, prime ou financement concessionnel.</li>
+<li><strong>« Montant Levé »</strong> : le montant total des financements que les Financeurs s’engagent à apporter au titre d’une Levée de Financement, tel qu’il ressort de la documentation de financement signée (contrat de prêt, pacte d’associés, bulletin de souscription, convention de subvention ou tout autre acte), qu’il soit décaissé immédiatement ou ultérieurement.</li>
+<li><strong>« Financeur »</strong> : toute banque, établissement financier, institution de financement du développement, bailleur de fonds, fonds d’investissement, investisseur institutionnel ou privé, opérateur stratégique, assureur ou organisme de garantie.</li>
+<li><strong>« Financeur Présenté »</strong> : tout Financeur que le Cabinet Conseil a identifié, contacté, sollicité ou présenté au Client, ou auquel il a transmis tout ou partie du dossier du Projet, pendant la durée du mandat.</li>
+<li><strong>« Société de Projet »</strong> : toute société constituée ou contrôlée par le Client pour porter, détenir, construire ou exploiter tout ou partie du Projet.</li>
+</ul>
+<hr />
+<h2 id="art2">ARTICLE 2 — OBJET DE LA MISSION</h2>
+<p>2.1 Le Client confie au Cabinet Conseil, qui l’accepte, un <strong>mandat exclusif</strong> de conseil financier et stratégique en vue de la structuration du Projet et de la Levée de Financement nécessaire à sa réalisation.</p>
+<p>2.2 Pendant la durée du mandat, le Client s’interdit de confier, directement ou indirectement, une mission de même nature à un autre conseil ou intermédiaire, et de solliciter des Financeurs sans en informer préalablement le Cabinet Conseil. Toute sollicitation directe d’un Financeur par le Client, ou tout contact qu’un Financeur établirait directement avec lui, est porté sans délai à la connaissance du Cabinet Conseil, qui est associé aux échanges.</p>
+<hr />
+<h2 id="art3">ARTICLE 3 — PRESTATIONS DU CABINET CONSEIL</h2>
+<p>Dans le cadre de la Mission, le Cabinet Conseil réalise les prestations suivantes, organisées en cinq (5) phases :</p>
+<p><strong>Phase I — Diagnostic et cadrage du Projet</strong></p>
+<ul>
+<li>Revue de la documentation existante : titre ou acte d’attribution du foncier SAPCO, études, plans, autorisations obtenues et à obtenir, état d’avancement du Projet ;</li>
+<li>Revue de la situation juridique et financière du Client et des sociétés concernées ;</li>
+<li>Identification des conditions préalables à la Levée de Financement (foncier, autorisations sanitaires et touristiques, études techniques, opérateurs) ;</li>
+<li>Feuille de route et calendrier de la Mission.</li>
+</ul>
+<p><strong>Phase II — Étude de faisabilité et plan d’affaires</strong></p>
+<ul>
+<li>Analyse du marché de la santé et du tourisme médical au Sénégal et dans la sous-région : demande, offre, concurrence, positionnement, politique tarifaire ;</li>
+<li>Définition du programme et du modèle économique du Projet (hôpital, centres spécialisés, hôtel, appartements médicalisés) ;</li>
+<li>Chiffrage du programme d’investissement et du calendrier de réalisation ;</li>
+<li>Élaboration du modèle financier : revenus et coûts d’exploitation prévisionnels, comptes de résultat, bilans et tableaux de flux de trésorerie prévisionnels sur la durée de l’investissement, indicateurs de rentabilité et de capacité de remboursement, analyses de sensibilité.</li>
+</ul>
+<p><strong>Phase III — Structuration de l’investissement et montage juridique</strong></p>
+<ul>
+<li>Recommandation sur l’organisation juridique du Projet : Société de Projet, répartition du capital, place des partenaires opérateurs (hospitalier, hôtelier) ;</li>
+<li>Définition du plan de financement cible : répartition entre fonds propres, quasi-fonds propres et dette ;</li>
+<li>Identification et comparaison des scénarios de Levée de Financement et recommandation du scénario offrant les meilleures chances de réussite ;</li>
+<li>Identification des régimes d’incitation applicables (Code des investissements, conventions avec l’État, avantages fiscaux et douaniers) et assistance dans les démarches correspondantes, en lien avec les conseils juridiques du Client.</li>
+</ul>
+<p><strong>Phase IV — Montage du dossier de Levée de Financement</strong></p>
+<ul>
+<li>Élaboration d’une note de présentation synthétique (teaser) et d’un mémorandum d’information sur le Projet ;</li>
+<li>Élaboration du dossier de financement adapté aux exigences de chaque catégorie de Financeurs ;</li>
+<li>Organisation de la salle de données (data room) ;</li>
+<li>Préparation des présentations aux Financeurs.</li>
+</ul>
+<p><strong>Phase V — Mise en œuvre de la Levée de Financement</strong></p>
+<ul>
+<li>Élaboration de la liste des Financeurs à approcher : banques locales et régionales, institutions de financement du développement, fonds d’investissement, investisseurs privés et stratégiques ;</li>
+<li>Définition d’une stratégie d’approche et de mise en concurrence des Financeurs ;</li>
+<li>Approche des Financeurs, transmission du dossier dans le respect de la confidentialité, organisation des réunions, visites de site et réponses aux demandes d’information ;</li>
+<li>Assistance dans la négociation des offres, des lettres d’intention et des termes et conditions des financements ;</li>
+<li>Assistance jusqu’à la signature de la documentation de financement et au premier décaissement, en lien avec les conseils juridiques du Client.</li>
+</ul>
+<p>Le Cabinet Conseil met en œuvre ses meilleurs efforts pour assister le Client dans la réalisation de la Mission. Il est tenu d’une obligation de moyens.</p>
+<hr />
+<h2 id="art4">ARTICLE 4 — LIVRABLES</h2>
+<p>Le Cabinet Conseil remet au Client les livrables suivants :</p>
+<table class="stack">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Livrable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I</td>
+<td>Rapport de diagnostic et feuille de route</td>
+</tr>
+<tr class="even">
+<td>II</td>
+<td>Étude de faisabilité et modèle financier</td>
+</tr>
+<tr class="odd">
+<td>III</td>
+<td>Note de structuration et plan de financement recommandé</td>
+</tr>
+<tr class="even">
+<td>IV</td>
+<td>Teaser, mémorandum d’information et dossier de financement</td>
+</tr>
+<tr class="odd">
+<td>V</td>
+<td>Liste des Financeurs, comptes rendus d’avancement, synthèse des offres reçues</td>
+</tr>
+</tbody>
+</table>
+<p>Chaque livrable est réputé accepté par le Client à défaut d’observations écrites motivées dans les dix (10) jours ouvrés suivant sa remise. Les observations formulées dans ce délai donnent lieu à une version révisée, sans que le calendrier de paiement prévu à l’article 6 en soit suspendu au-delà de quinze (15) jours.</p>
+<hr />
+<h2 id="art5">ARTICLE 5 — ÉQUIPE DE MISSION</h2>
+<p>5.1 La Mission est conduite et dirigée par le Cabinet Conseil, sous la responsabilité de M. Rachid ELMAATAOUI.</p>
+<p>5.2 Le Cabinet Conseil peut associer à l’exécution de la Mission les membres de son réseau, et notamment son partenaire local <strong>Minka Advisory</strong> (Dakar), qui assure la relation de proximité avec le Client et le suivi sur place. Il peut également recourir à des experts de son choix. Il demeure seul responsable à l’égard du Client de l’exécution de la Mission et seul habilité à facturer et à percevoir la rémunération prévue au présent mandat.</p>
+<p>5.3 Le Client désigne un interlocuteur unique disposant des pouvoirs nécessaires pour suivre la Mission et prendre les décisions qui s’y rapportent : M./Mme <span class="blank">[●]</span>.</p>
+<hr />
+<h2 id="art6">ARTICLE 6 — RÉMUNÉRATION</h2>
+<p>En contrepartie de la Mission, le Client verse au Cabinet Conseil une commission forfaitaire et une commission de succès.</p>
+<h3 id="commission-forfaitaire">6.1 Commission forfaitaire</h3>
+<p>La commission forfaitaire est fixée à <strong><span class="blank">[●]</span> FCFA hors taxes</strong>, payable comme suit :</p>
+<table class="stack">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Échéance</th>
+<th>Montant HT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>À la signature du présent mandat</td>
+<td><span class="blank">[●]</span> FCFA</td>
+</tr>
+<tr class="even">
+<td>À la remise de l’étude de faisabilité et du modèle financier (Phase II)</td>
+<td><span class="blank">[●]</span> FCFA</td>
+</tr>
+<tr class="odd">
+<td>À la remise du mémorandum d’information et du dossier de financement (Phase IV)</td>
+<td><span class="blank">[●]</span> FCFA</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong><span class="blank">[●]</span> FCFA</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La commission forfaitaire reste acquise au Cabinet Conseil quelle que soit l’issue de la Levée de Financement.</p>
+<h3 id="commission-de-succès">6.2 Commission de succès</h3>
+<p>Pour toute Levée de Financement réalisée, le Client verse au Cabinet Conseil une commission de succès calculée sur le Montant Levé, égale à :</p>
+<ul>
+<li><strong><span class="blank">[●]</span> % hors taxes</strong> du Montant Levé sous forme de fonds propres et quasi-fonds propres ;</li>
+<li><strong><span class="blank">[●]</span> % hors taxes</strong> du Montant Levé sous forme de dette (prêts bancaires, financement de projet, crédit-bail, financement islamique) ;</li>
+<li><strong><span class="blank">[●]</span> % hors taxes</strong> du Montant Levé sous forme de subventions, garanties ou financements concessionnels.</li>
+</ul>
+<p>La commission forfaitaire effectivement réglée vient en déduction de la commission de succès.</p>
+<p>La commission de succès est exigible à la signature de la documentation de financement correspondante. Elle est payée au plus tard lors du premier décaissement des fonds ou de la libération du capital, et en tout état de cause dans les trente (30) jours suivant la signature. Lorsque le financement est décaissé en plusieurs tranches, la commission reste calculée sur le Montant Levé total.</p>
+<p>La commission de succès demeure acquise au Cabinet Conseil même en cas d’annulation, de réduction, de contestation ou de révision ultérieure du financement, pour quelque cause que ce soit, dès lors que cette cause n’est pas imputable au Cabinet Conseil.</p>
+<h3 id="modalités-de-paiement">6.3 Modalités de paiement</h3>
+<p>Les factures sont payables à réception, par virement sur le compte bancaire indiqué par le Cabinet Conseil, dans la devise de facturation. Toute somme non payée à l’échéance porte intérêt de plein droit, sans mise en demeure préalable, au taux de <span class="blank">[un pour cent (1 %)]</span> par mois de retard. En cas de retard de paiement supérieur à trente (30) jours, le Cabinet Conseil peut suspendre l’exécution de la Mission jusqu’à complet paiement.</p>
+<h3 id="taxes-et-retenues">6.4 Taxes et retenues</h3>
+<p>Les montants stipulés s’entendent hors taxes. Les taxes indirectes éventuellement applicables sont à la charge du Client. Si le Client est légalement tenu d’opérer une retenue à la source sur les sommes dues au Cabinet Conseil, il majore le paiement de telle sorte que le Cabinet Conseil perçoive, après retenue, le montant qu’il aurait perçu en l’absence de retenue. Il lui remet dans les trente (30) jours le justificatif de versement de la retenue à l’administration fiscale.</p>
+<hr />
+<h2 id="art7">ARTICLE 7 — FRAIS</h2>
+<p>7.1 Les frais de déplacement et de séjour du Cabinet Conseil hors de Dakar, ainsi que les frais de traduction, de reprographie et d’envoi, sont refacturés au Client à leur coût réel, sur justificatifs, dans la limite d’un budget préalablement approuvé par écrit par le Client.</p>
+<p>7.2 Les conseils externes (avocats, notaires, auditeurs, experts techniques, bureaux d’études, évaluateurs) dont l’intervention est nécessaire à la Mission sont engagés par le Client, ou par le Cabinet Conseil avec l’autorisation préalable écrite du Client. Leurs honoraires sont à la charge du Client.</p>
+<hr />
+<h2 id="art8">ARTICLE 8 — OBLIGATIONS DU CLIENT ET INFORMATIONS</h2>
+<p>8.1 Le Client communique au Cabinet Conseil, de manière complète et dans les meilleurs délais, toutes les informations et tous les documents nécessaires à la bonne exécution de la Mission. Il garantit leur sincérité et leur exactitude.</p>
+<p>8.2 Les documents établis par le Cabinet Conseil le sont à partir des informations communiquées par le Client ou issues de sources publiques. Le Cabinet Conseil n’est pas tenu de les vérifier et ne peut être tenu responsable de leur inexactitude. Le Client informe sans délai le Cabinet Conseil de toute inexactitude ou omission significative qu’il constate.</p>
+<p>8.3 Le Client informe le Cabinet Conseil de tout événement susceptible d’affecter le Projet ou la Levée de Financement. Il lui fait part de tout contact établi avec un Financeur.</p>
+<p>8.4 Le Cabinet Conseil tient le Client régulièrement informé de l’avancement de la Mission et lui adresse, pendant la Phase V, un compte rendu au moins mensuel des démarches effectuées auprès des Financeurs.</p>
+<hr />
+<h2 id="art9">ARTICLE 9 — NON-CONTOURNEMENT ET DROIT DE SUITE</h2>
+<p>9.1 Le Client s’interdit, pendant la durée du mandat et pendant les <strong>dix-huit (18) mois</strong> qui suivent son terme, quelle qu’en soit la cause, de conclure, directement ou par personne interposée, une Levée de Financement avec un Financeur Présenté sans le concours du Cabinet Conseil.</p>
+<p>9.2 Toute Levée de Financement conclue avec un Financeur Présenté pendant cette période donne lieu au paiement de la commission de succès prévue à l’article 6.2, comme si elle avait été réalisée pendant le mandat.</p>
+<p>9.3 Le Cabinet Conseil remet au Client, au terme du mandat, la liste des Financeurs Présentés. Cette liste fait foi entre les Parties, sauf contestation écrite motivée du Client dans les quinze (15) jours de sa réception.</p>
+<hr />
+<h2 id="art10">ARTICLE 10 — CONFIDENTIALITÉ</h2>
+<p>10.1 Le Cabinet Conseil agit dans le respect de la plus stricte confidentialité et ne communique aucune information relative au Client ou au Projet à un tiers sans l’autorisation du Client, sauf aux Financeurs Présentés et aux membres de son équipe de mission qui ont besoin d’en connaître, eux-mêmes tenus à la même obligation. L’Accord de Confidentialité demeure applicable.</p>
+<p>10.2 Le Client s’interdit de communiquer à des tiers les études, notes, modèles et documents établis par le Cabinet Conseil, sauf à ses conseils et aux Financeurs dans le cadre de la Levée de Financement, ou en vertu d’une obligation légale.</p>
+<p>10.3 Le Client reconnaît que le Cabinet Conseil peut entretenir des relations d’affaires avec des tiers ayant un lien avec la Mission. Les informations confidentielles obtenues auprès de ces tiers ne lui sont pas divulguées.</p>
+<p>10.4 Le Cabinet Conseil conserve la propriété intellectuelle de ses méthodes, outils et modèles. Le Client dispose d’un droit d’utilisation des livrables pour les besoins du Projet, sous réserve du paiement intégral des sommes dues.</p>
+<hr />
+<h2 id="art11">ARTICLE 11 — RÉFÉRENCES ET COMMUNICATION</h2>
+<p>Après la réalisation de la Levée de Financement, le Cabinet Conseil et les membres de son équipe de mission, notamment Minka Advisory, peuvent faire état de leur intervention dans leurs références professionnelles et publier, à leurs frais, une annonce décrivant leur rôle dans l’opération. Ils peuvent mentionner le nom du Projet et le montant levé, sauf opposition écrite du Client. Aucune information confidentielle n’est divulguée à cette occasion.</p>
+<hr />
+<h2 id="art12">ARTICLE 12 — RESPONSABILITÉ ET INDEMNISATION</h2>
+<p>12.1 La responsabilité du Cabinet Conseil ne peut être engagée qu’en cas de faute prouvée dans l’exécution de la Mission. Elle est limitée, toutes causes confondues, au montant des honoraires effectivement perçus au titre du présent mandat, sauf faute lourde ou intentionnelle.</p>
+<p>12.2 Le Cabinet Conseil ne garantit ni l’obtention d’un financement, ni son montant, ni ses conditions. Les décisions de financement relèvent de la seule appréciation des Financeurs, et les décisions d’investissement et d’engagement relèvent du seul Client.</p>
+<p>12.3 Le Client garantit et indemnise le Cabinet Conseil et les membres de son équipe de mission contre toute réclamation de tiers, et contre tous coûts en résultant, liée directement ou indirectement au présent mandat ou aux informations fournies par le Client, sauf faute lourde ou intentionnelle du Cabinet Conseil.</p>
+<hr />
+<h2 id="art13">ARTICLE 13 — CONFORMITÉ</h2>
+<p>13.1 Chaque Partie s’engage à respecter les lois applicables en matière de lutte contre la corruption, le blanchiment de capitaux et le financement du terrorisme, ainsi que les politiques d’intégrité des Financeurs. Le Client communique au Cabinet Conseil, sur demande, les informations permettant d’identifier ses bénéficiaires effectifs et l’origine des fonds propres apportés au Projet.</p>
+<p>13.2 Le Cabinet Conseil intervient en qualité de conseil du Client. Il ne collecte ni ne reçoit aucun fonds destiné au Projet et ne se substitue pas aux intermédiaires agréés lorsque leur intervention est requise par la réglementation applicable.</p>
+<p>13.3 Tout manquement grave du Client au présent article autorise le Cabinet Conseil à résilier le mandat avec effet immédiat, les sommes échues restant dues.</p>
+<hr />
+<h2 id="art14">ARTICLE 14 — DURÉE ET RÉSILIATION</h2>
+<p>14.1 Le présent mandat prend effet à la date de sa signature pour une durée de <strong>douze (12) mois</strong>. Il est renouvelable par tacite reconduction par périodes de trois (3) mois, sauf dénonciation par l’une des Parties par écrit, avec un préavis de trente (30) jours avant l’échéance.</p>
+<p>14.2 Chaque Partie peut résilier le mandat en cas de manquement grave de l’autre Partie non réparé dans les trente (30) jours suivant une mise en demeure écrite.</p>
+<p>14.3 En cas de résiliation, quelle qu’en soit la cause, la commission forfaitaire échue reste due. La fraction correspondant à la phase en cours est due au prorata des travaux réalisés. Les articles 6, 9, 10, 11, 12 et 15 continuent de produire leurs effets après la fin du mandat.</p>
+<hr />
+<h2 id="art15">ARTICLE 15 — DROIT APPLICABLE ET RÈGLEMENT DES LITIGES</h2>
+<p>15.1 Le présent mandat est régi par le droit des Émirats arabes unis, tel qu’applicable dans l’Émirat de Dubaï.</p>
+<p>15.2 Les Parties recherchent d’abord une solution amiable. À défaut d’accord dans les trente (30) jours suivant la notification du différend, celui-ci est tranché définitivement par voie d’arbitrage, par un arbitre unique, selon le règlement d’arbitrage du <strong>Dubai International Arbitration Centre (DIAC)</strong>. Le siège de l’arbitrage est fixé à Dubaï et la langue de l’arbitrage est le français. La sentence peut être exécutée devant toute juridiction compétente, notamment en application de la Convention de New York du 10 juin 1958.</p>
+<hr />
+<h2 id="art16">ARTICLE 16 — DISPOSITIONS DIVERSES</h2>
+<p>16.1 <strong>Intégralité.</strong> Le présent mandat et l’Accord de Confidentialité constituent l’intégralité de l’accord des Parties sur leur objet.</p>
+<p>16.2 <strong>Modification.</strong> Toute modification fait l’objet d’un avenant écrit signé par les deux Parties.</p>
+<p>16.3 <strong>Notifications.</strong> Les notifications sont faites par écrit, par courrier remis contre décharge ou par courriel avec accusé de réception, aux adresses suivantes : Client : <span class="blank">[●]</span> ; Cabinet Conseil : <span class="blank">[●]</span>.</p>
+<p>16.4 <strong>Signature électronique.</strong> Les Parties acceptent la signature électronique du présent mandat.</p>
+<p>16.5 <strong>Élection de domicile.</strong> Les Parties font élection de domicile à leurs adresses respectives indiquées en tête des présentes.</p>
+<hr />
+<p>Fait à <span class="blank">[●]</span>, le <span class="blank">[●]</span>, en deux (2) exemplaires originaux.</p>
+<table class="stack">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pour <strong>le Client</strong></th>
+<th>Pour <strong>XELANC FZCO</strong> (Tareeq Advisory)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nom : <span class="blank">[●]</span></td>
+<td>Nom : Rachid ELMAATAOUI</td>
+</tr>
+<tr class="even">
+<td>Qualité : Promoteur du Projet, <span class="blank">[●]</span> de la société <span class="blank">[●]</span></td>
+<td>Qualité : <span class="blank">[●]</span></td>
+</tr>
+<tr class="odd">
+<td>Signature précédée de la mention « Lu et approuvé »</td>
+<td>Signature précédée de la mention « Lu et approuvé »</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+<footer class="foot"><b>TAREEQ ADVISORY</b> — marque de XELANC FZCO<br>Dubai Silicon Oasis, DSO IFZA, IFZA Properties, Dubaï, Émirats arabes unis</footer>
+</div>
+</body></html>

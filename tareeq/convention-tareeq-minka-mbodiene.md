@@ -3,7 +3,7 @@ title: "CONVENTION-CADRE DE COLLABORATION ET DE PARTAGE D'HONORAIRES"
 subtitle: "Tareeq Advisory — Réseau des conseillers Tareeq Africa Bridge"
 ---
 
-**Référence :** TQ-CC-001/2026 — Minka Advisory
+**Référence :** TQ-CC-001/2026 — Minka Advisory  
 **Version :** projet du [●] décembre 2026 — à relire par un conseil juridique avant signature
 
 ---
@@ -316,7 +316,7 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 
 ## ANNEXE 2 — FICHE AFFAIRE N° 001 — PÔLE HOSPITALIER DE MBODIÈNE
 
-*(Une Fiche par Affaire. Elle complète la convention-cadre TQ-CC-[●]/2026 et prévaut sur elle pour cette Affaire.)*
+*(Une Fiche par Affaire. Elle complète la convention-cadre TQ-CC-001/2026 et prévaut sur elle pour cette Affaire.)*
 
 **1. Parties** : Tareeq Advisory et Minka Advisory. L'Apporteur Initial désigné au point 8 est rémunéré au titre de sa propre convention avec Tareeq Advisory.
 

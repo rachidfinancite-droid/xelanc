@@ -53,7 +53,7 @@ Dans la présente convention, les termes ci-dessous ont le sens suivant :
 - **« Honoraires Encaissés »** : les sommes hors taxes effectivement encaissées par Tariq Advisory auprès du Client au titre du Contrat Client (honoraires fixes, acomptes, honoraires de succès), **déduction faite** des Frais de Mission définis à l'article 7.3, des taxes et des retenues à la source éventuellement supportées, et des frais bancaires de transfert.
 - **« Frais de Mission »** : les frais directs engagés pour l'exécution de l'Affaire (déplacements, hébergement, traductions, frais de dossier, frais de tiers), dans les conditions de l'article 7.3.
 - **« Financeurs »** : les banques, établissements financiers, bailleurs de fonds, institutions de développement, fonds d'investissement et investisseurs sollicités dans le cadre d'une Affaire.
-- **« Sous-Apporteur »** : toute personne qui a introduit le Client auprès du Partenaire et à laquelle le Partenaire a choisi de rétrocéder une partie de sa propre quote-part, dans les conditions de l'article 8.
+- **« Apporteur Initial »** : la personne qui a introduit le Client ou l'opportunité auprès du Partenaire, agréée par Tariq Advisory et rémunérée directement par lui dans les conditions de l'article 8.
 
 ---
 
@@ -147,15 +147,17 @@ Le niveau retenu suppose que le Partenaire accomplisse effectivement les tâches
 
 ---
 
-## ARTICLE 8 — SOUS-APPORTEUR
+## ARTICLE 8 — APPORTEUR INITIAL ET CENTRALISATION DES PAIEMENTS
 
-8.1 Le Partenaire peut rétrocéder une partie de sa propre quote-part à un Sous-Apporteur. Cette rétrocession est **à sa charge exclusive** et ne réduit en rien la quote-part de Tariq Advisory.
+8.1 **Centralisation.** Tariq Advisory est seul habilité à encaisser les honoraires d'une Affaire et à rémunérer l'ensemble des personnes qui y ont contribué. Aucune personne ne peut être rémunérée au titre d'une Affaire si elle n'est pas nommément désignée dans la Fiche Affaire signée par les deux Parties.
 
-8.2 Le Partenaire déclare l'identité du Sous-Apporteur et la nature de sa contribution dans la Fiche Affaire. Il garantit que le Sous-Apporteur respecte les obligations de l'article 11 (conformité). Le Partenaire est seul responsable du paiement du Sous-Apporteur et garantit Tariq Advisory contre toute réclamation de sa part.
+8.2 **Déclaration et agrément.** Si le Client a été introduit auprès du Partenaire par un tiers, le Partenaire le déclare **avant la signature de la Fiche Affaire**, en indiquant son identité et sa contribution exacte. Tariq Advisory est libre d'agréer ou non cet Apporteur Initial, après vérification de son identité, de sa contribution réelle et de l'absence de conflit d'intérêts (article 11).
 
-8.3 Le Sous-Apporteur n'a aucun lien contractuel avec Tariq Advisory. Il ne peut se prévaloir de la présente convention.
+8.3 **Contrat direct et paiement direct.** L'Apporteur Initial agréé signe directement avec Tariq Advisory une convention d'apporteur d'affaires. Tariq Advisory lui verse directement sa rémunération, sur les Honoraires Encaissés, au taux fixé dans la Fiche Affaire, selon les mêmes modalités que l'article 6 (paiement à l'encaissement, sur facture, sur un compte bancaire à son nom).
 
-8.4 Il est rappelé qu'aucune rétrocession ne peut bénéficier, directement ou indirectement, à un dirigeant, salarié ou représentant du Client ou d'un Financeur, ni à un agent public (article 11).
+8.4 **Liste fermée.** Une fois la Fiche Affaire signée, aucun intervenant supplémentaire ne peut être ajouté ou rémunéré, ni par Tariq Advisory au titre de la quote-part du Partenaire, ni à la demande du Partenaire, sauf avenant signé par les deux Parties. Le Partenaire s'interdit de promettre une rémunération à un tiers au titre d'une Affaire. S'il le fait malgré tout, il en supporte seul la charge et garantit Tariq Advisory contre toute réclamation.
+
+8.5 **Interdictions.** Aucune rémunération ne peut bénéficier, directement ou indirectement, à un dirigeant, salarié ou représentant du Client ou d'un Financeur, ni à un agent public (article 11).
 
 ---
 
@@ -189,9 +191,9 @@ b) de solliciter directement les Financeurs, partenaires et contacts introduits 
 
 11.1 **Anticorruption.** Chaque Partie s'engage à respecter les lois applicables en matière de lutte contre la corruption, le trafic d'influence, le blanchiment de capitaux et le financement du terrorisme, notamment les textes en vigueur dans les pays d'exécution de l'Affaire et, le cas échéant, les normes anticorruption des Financeurs.
 
-11.2 **Interdictions.** Le Partenaire s'interdit d'offrir, promettre ou verser, directement ou par intermédiaire (y compris un Sous-Apporteur), tout paiement, cadeau ou avantage indu à un agent public, à un dirigeant ou salarié du Client ou d'un Financeur, ou à toute personne, en vue d'obtenir ou de conserver une Affaire, un financement ou un avantage.
+11.2 **Interdictions.** Le Partenaire s'interdit d'offrir, promettre ou verser, directement ou par intermédiaire, tout paiement, cadeau ou avantage indu à un agent public, à un dirigeant ou salarié du Client ou d'un Financeur, ou à toute personne, en vue d'obtenir ou de conserver une Affaire, un financement ou un avantage.
 
-11.3 **Connaissance du partenaire.** Le Partenaire communique à Tariq Advisory, sur demande, les informations et justificatifs permettant de vérifier son identité, celle de ses bénéficiaires effectifs et du Sous-Apporteur, et l'absence de conflit d'intérêts. Il déclare sans délai tout lien avec un agent public ou un décideur du Client ou d'un Financeur.
+11.3 **Connaissance du partenaire.** Le Partenaire communique à Tariq Advisory, sur demande, les informations et justificatifs permettant de vérifier son identité, celle de ses bénéficiaires effectifs et de l'Apporteur Initial, et l'absence de conflit d'intérêts. Il déclare sans délai tout lien avec un agent public ou un décideur du Client ou d'un Financeur.
 
 11.4 **Conflits d'intérêts.** Chaque Partie informe l'autre de toute situation de conflit d'intérêts. Le Partenaire ne peut être rémunéré par une autre partie à l'opération (notamment un Financeur) sans l'accord écrit préalable de Tariq Advisory et du Client.
 
@@ -286,7 +288,7 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 
 *(Une Fiche par Affaire. Elle complète la convention-cadre TA-CC-[●]/2026 et prévaut sur elle pour cette Affaire.)*
 
-**1. Parties** : Tariq Advisory et [NOM DU PARTENAIRE].
+**1. Parties** : Tariq Advisory et [NOM DU PARTENAIRE]. L'Apporteur Initial désigné au point 8 est rémunéré au titre de sa propre convention avec Tariq Advisory.
 
 **2. Client** : [dénomination, forme, pays, RCCM/NINEA] — interlocuteur : [●].
 
@@ -313,10 +315,11 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 | Bénéficiaire | Quote-part | Commentaire |
 |---|---|---|
 | **Tariq Advisory** | **50 %** | Dont 10 % affectés à l'équipe locale de production et 40 % à la rémunération des travaux de conseil, de structuration et de levée de fonds (répartition interne à Tariq Advisory) |
-| **Partenaire** | **50 %** | Quote-part brute. Le Partenaire rétrocède à sa charge 10 % des Honoraires Encaissés au Sous-Apporteur désigné ci-dessous et conserve 40 % (article 8) |
+| **Partenaire** | **40 %** | Quote-part du Partenaire, payée par Tariq Advisory |
+| **Apporteur Initial** | **10 %** | Payée directement par Tariq Advisory à l'Apporteur Initial agréé, en vertu de sa propre convention d'apporteur (article 8) |
 | **Total** | **100 %** | |
 
-**8. Sous-Apporteur déclaré** : [nom, pays, rôle dans l'introduction du Client] — rétrocession : 10 % des Honoraires Encaissés, **payée par le Partenaire sur sa quote-part**. Le Partenaire confirme que le Sous-Apporteur n'est ni agent public, ni dirigeant ou salarié du Client ou d'un Financeur.
+**8. Apporteur Initial agréé** : [nom, pays, rôle dans l'introduction du Client] — 10 % des Honoraires Encaissés, **payés directement par Tariq Advisory** (convention d'apporteur n° [●]). Le Partenaire déclare qu'aucune autre personne n'a contribué à l'introduction du Client ni ne s'est vu promettre une rémunération au titre de cette Affaire. L'Apporteur Initial déclare n'être ni agent public, ni dirigeant ou salarié du Client ou d'un Financeur.
 
 **9. Frais de Mission** : budget prévisionnel [●]. Prise en charge : [refacturés au Client / à défaut, imputés sur les premiers honoraires encaissés, article 7.3]. Approbation préalable écrite requise au-delà de [●].
 

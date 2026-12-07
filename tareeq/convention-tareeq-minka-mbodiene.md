@@ -4,7 +4,7 @@ subtitle: "Tareeq Advisory — Réseau des conseillers Tareeq Africa Bridge"
 ---
 
 **Référence :** TQ-CC-001/2026 — Minka Advisory  
-**Version :** projet n° 3 du [●] décembre 2026 — à relire par un conseil juridique avant signature
+**Version :** version définitive du [●] décembre 2026
 
 ---
 
@@ -18,7 +18,7 @@ ci-après dénommée **« Tareeq Advisory »** ou **« le Cabinet »**,
 
 **ET**
 
-**MINKA ADVISORY**, [forme sociale] au capital de [●] FCFA, immatriculée au RCCM de Dakar sous le n° [●], NINEA [●], dont le siège est situé [●], Dakar (Sénégal), représentée par [M./Mme ●], en sa qualité de [●], dûment habilité(e),
+**MINKA ADVISORY**, [forme sociale] au capital de [●] FCFA, immatriculée au RCCM de Dakar sous le n° [●], NINEA [●], dont le siège est situé [●], Dakar (Sénégal), représentée par M./Mme [●], en sa qualité de [●], dûment habilité(e),
 
 ci-après dénommée **« Minka Advisory »** ou **« le Partenaire »**,
 
@@ -250,7 +250,7 @@ c) de débaucher ou de solliciter, pour son compte ou celui d'un tiers, un salar
 
 9.2 **Période de suite.** Si un Contrat Client, ou un financement obtenu auprès d'un Financeur approché pendant l'Affaire, est signé dans les **dix-huit (18) mois** suivant la fin de la convention ou du Contrat de Mission, la Part Réseau reste due sur les honoraires correspondants.
 
-9.3 **Indemnité forfaitaire.** En cas de manquement au présent article, la Partie défaillante verse à l'autre, à titre d'indemnité forfaitaire convenue, une somme égale à la quote-part que cette dernière aurait perçue si l'opération avait été conduite dans le cadre de la présente convention, sur la base des honoraires effectivement perçus par la Partie défaillante ou par toute personne interposée. À défaut de pouvoir déterminer ces honoraires, l'indemnité est égale à **[trois pour cent (3 %)]** du montant de l'opération réalisée (montant du financement obtenu, valeur de la transaction ou montant de la dette restructurée). Les Parties reconnaissent que ce montant constitue une estimation raisonnable du préjudice subi, au sens de l'article 390 du Code civil des Émirats arabes unis.
+9.3 **Indemnité forfaitaire.** En cas de manquement au présent article, la Partie défaillante verse à l'autre, à titre d'indemnité forfaitaire convenue, une somme égale à la quote-part que cette dernière aurait perçue si l'opération avait été conduite dans le cadre de la présente convention, sur la base des honoraires effectivement perçus par la Partie défaillante ou par toute personne interposée. À défaut de pouvoir déterminer ces honoraires, l'indemnité est égale à **trois pour cent (3 %)** du montant de l'opération réalisée (montant du financement obtenu, valeur de la transaction ou montant de la dette restructurée). Les Parties reconnaissent que ce montant constitue une estimation raisonnable du préjudice subi, au sens de l'article 390 du Code civil des Émirats arabes unis.
 
 9.4 **Information et preuve.** La Partie qui soupçonne un contournement peut demander à l'autre Partie, qui s'engage à les lui fournir dans les quinze (15) jours, toute information sur ses relations avec le Client, le Financeur ou le contact concerné. Le refus ou le silence vaut présomption de manquement, sauf preuve contraire.
 

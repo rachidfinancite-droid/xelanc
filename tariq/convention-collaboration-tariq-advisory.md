@@ -32,7 +32,7 @@ ci-après dénommés ensemble **« les Parties »** et individuellement **« une
 
 A. Tariq Advisory est un cabinet de conseil en stratégie et en ingénierie financière. Il accompagne les entreprises, porteurs de projets et institutions dans la structuration de leurs projets, la préparation de leurs dossiers de financement et la recherche de financements auprès des banques, bailleurs de fonds et investisseurs.
 
-B. Tariq Advisory anime un réseau d'adhérents (consultants, conseillers et dirigeants indépendants), notamment issus du programme **Advisory Accelerator**, auxquels il propose plusieurs formes de collaboration, de l'abonnement simple jusqu'au co-conseil sur des missions conjointes.
+B. Tariq Advisory anime un réseau d'adhérents (cabinets, consultants, conseillers et dirigeants indépendants, qui conservent leur propre marque et leur propre clientèle), notamment issus du programme **Advisory Accelerator**, auxquels il propose plusieurs formes de collaboration, de l'abonnement simple jusqu'au co-conseil sur des missions conjointes.
 
 C. Le Partenaire est membre de ce réseau et participe au programme Advisory Accelerator. Il dispose d'un réseau de relations et d'une présence locale lui permettant d'identifier des opportunités de mission et d'accompagner leur réalisation.
 
@@ -107,7 +107,15 @@ Le niveau retenu suppose que le Partenaire accomplisse effectivement les tâches
 
 ## ARTICLE 5 — CONTRAT CLIENT ET CONDUITE DE LA MISSION
 
-5.1 **Titulaire du mandat.** Sauf pour le niveau 4, le Contrat Client est conclu entre le Client et Tariq Advisory, qui facture le Client et encaisse seul les honoraires. Le Partenaire ne peut ni engager Tariq Advisory, ni négocier ou percevoir des honoraires auprès du Client, ni signer quelque document que ce soit en son nom, sans mandat écrit et préalable.
+5.1 **Signature du Contrat Client.** Sauf pour le niveau 4, la Fiche Affaire retient l'une des deux formules suivantes :
+
+a) **Tariq Advisory signataire unique** : le Contrat Client est conclu entre le Client et Tariq Advisory. Le Partenaire est nommé dans le Contrat Client comme membre de l'équipe de mission, avec son rôle ;
+
+b) **Groupement avec Tariq Advisory mandataire** : le Contrat Client est signé par Tariq Advisory, en qualité de mandataire (chef de file) du groupement, et par le Partenaire, en qualité de co-traitant. Le Contrat Client décrit les prestations de chacun et stipule que l'intégralité des honoraires est facturée par le mandataire et payée sur son seul compte, au nom et pour le compte du groupement.
+
+Dans les deux formules, Tariq Advisory facture le Client et encaisse seul la totalité des honoraires, puis les répartit selon l'article 6 et l'article 8. Le Partenaire ne facture pas le Client et ne perçoit aucune somme de sa part.
+
+5.1 bis **Pouvoirs.** Le Partenaire ne peut ni engager Tariq Advisory, ni négocier ou percevoir des honoraires auprès du Client, ni signer un document au nom de Tariq Advisory ou du groupement, sans mandat écrit et préalable.
 
 5.2 **Pilotage.** Tariq Advisory pilote la mission, garantit la qualité des livrables et reste seul responsable de leur contenu à l'égard du Client et des Financeurs.
 
@@ -115,7 +123,7 @@ Le niveau retenu suppose que le Partenaire accomplisse effectivement les tâches
 
 5.4 **Relation Client.** Lorsque la relation Client est confiée au Partenaire, celui-ci veille à la maintenir dans un esprit de transparence et de loyauté envers Tariq Advisory. Il associe Tariq Advisory aux échanges significatifs, ne prend aucun engagement au nom du Cabinet et transmet sans délai toute information utile reçue du Client.
 
-5.5 **Image et communication.** Le Partenaire se présente au Client et aux Financeurs comme « partenaire de Tariq Advisory » ou « conseiller associé à la mission ». Il n'utilise la marque, le logo et les documents de Tariq Advisory que dans le cadre de l'Affaire et selon les instructions du Cabinet.
+5.5 **Image et communication.** Le Partenaire se présente au Client et aux Financeurs sous sa propre dénomination, en qualité de « co-conseil associé à Tariq Advisory » ou de « partenaire de Tariq Advisory », selon le niveau retenu. Il n'utilise la marque, le logo et les documents de Tariq Advisory que dans les conditions de l'article 12 et selon les instructions du Cabinet.
 
 ---
 
@@ -203,53 +211,81 @@ b) de solliciter directement les Financeurs, partenaires et contacts introduits 
 
 ---
 
-## ARTICLE 12 — INDÉPENDANCE DES PARTIES
+## ARTICLE 12 — RÉFÉRENCES, VISIBILITÉ ET APPARTENANCE AU RÉSEAU
+
+12.1 **Principe.** Les Parties reconnaissent que le Partenaire développe son propre cabinet et a un intérêt légitime à faire valoir les missions auxquelles il a contribué. Que le Contrat Client soit signé par Tariq Advisory seul ou en groupement, le Partenaire bénéficie des droits de référence prévus au présent article.
+
+12.2 **Droit de citer la mission.** Pour toute Affaire de niveau 2, 3 ou 4 menée à son terme, le Partenaire peut citer l'Affaire dans ses références professionnelles (site internet, plaquette, réseaux sociaux, réponses à appels d'offres, dossiers de candidature), en décrivant fidèlement son rôle selon la formulation fixée dans la Fiche Affaire. À titre indicatif :
+
+| Niveau | Formulation de référence |
+|---|---|
+| 2 — Apporteur de relation | « Mission de [nature] pour [Client], réalisée en partenariat avec Tariq Advisory » |
+| 3 — Co-conseil | « Mission de [nature] pour [Client], conduite par [Cabinet du Partenaire] en co-conseil avec Tariq Advisory » |
+| 4 — Chef de file | « Mission de [nature] pour [Client], conduite par [Cabinet du Partenaire], avec l'appui de Tariq Advisory » |
+
+Le Partenaire ne peut se présenter comme le seul conseil de l'Affaire, ni s'attribuer les travaux réalisés par Tariq Advisory, ni faire état d'un montant ou d'un résultat non confirmé.
+
+12.3 **Accord du Client.** La citation nominative du Client, du projet ou des montants est subordonnée à l'accord du Client. Tariq Advisory s'efforce d'inclure dans le Contrat Client une clause autorisant Tariq Advisory et le Partenaire à citer la mission dans leurs références. À défaut d'accord, la référence est présentée de façon anonyme (secteur, pays, nature et ordre de grandeur de l'opération).
+
+12.4 **Attestations.** À la fin de l'Affaire, Tariq Advisory remet au Partenaire, sur demande, une **attestation de référence** décrivant la mission, la période, le rôle du Partenaire et, si le Client l'autorise, le montant obtenu. Tariq Advisory demande en outre au Client une attestation de bonne exécution qui mentionne Tariq Advisory et le Partenaire avec leurs rôles respectifs.
+
+12.5 **Visibilité pendant la mission.** Pour les Affaires de niveau 3, le Partenaire figure, sous sa propre dénomination, dans l'équipe de mission présentée au Client et aux Financeurs, et les livrables portent la mention « Tariq Advisory, en co-conseil avec [Cabinet du Partenaire] ».
+
+12.6 **Appartenance au réseau.** Pendant la durée de la présente convention, le Partenaire peut faire usage de la mention « **Cabinet partenaire du réseau Tariq Advisory** », et du logo associé, conformément à la charte transmise par Tariq Advisory. Le Partenaire conserve sa propre dénomination, sa propre marque, sa propre clientèle et sa liberté d'exercer en dehors des Affaires. La présente convention ne constitue pas une franchise : elle ne confère aucune exclusivité territoriale, n'impose aucun savoir-faire ni approvisionnement, et ne donne lieu à aucune redevance de marque. L'usage de la mention et du logo cesse à la fin de la convention.
+
+12.7 **Réciprocité.** Tariq Advisory peut également citer l'Affaire dans ses propres références, en mentionnant la participation du Partenaire lorsque l'Affaire relève du niveau 3 ou 4.
+
+12.8 **Durée.** Le droit de citer les Affaires menées à leur terme est acquis au Partenaire et survit à la fin de la convention, sous réserve du respect de l'article 10 (confidentialité).
+
+---
+
+## ARTICLE 13 — INDÉPENDANCE DES PARTIES
 
 Les Parties agissent en professionnels indépendants. La présente convention ne crée ni société, ni association en participation, ni mandat général, ni contrat de travail, ni agence commerciale entre elles. Chaque Partie assume seule ses obligations sociales, fiscales et d'assurance.
 
 ---
 
-## ARTICLE 13 — RESPONSABILITÉ ET ASSURANCE
+## ARTICLE 14 — RESPONSABILITÉ ET ASSURANCE
 
-13.1 Chaque Partie est responsable de la bonne exécution des tâches qui lui sont attribuées. Elle garantit l'autre Partie contre les conséquences de ses fautes.
+14.1 Chaque Partie est responsable de la bonne exécution des tâches qui lui sont attribuées. Elle garantit l'autre Partie contre les conséquences de ses fautes.
 
-13.2 Sauf faute lourde ou intentionnelle, ou manquement aux articles 9, 10 et 11, la responsabilité de chaque Partie envers l'autre au titre d'une Affaire est limitée au montant de la quote-part qu'elle a perçue au titre de cette Affaire.
+14.2 Sauf faute lourde ou intentionnelle, ou manquement aux articles 9, 10 et 11, la responsabilité de chaque Partie envers l'autre au titre d'une Affaire est limitée au montant de la quote-part qu'elle a perçue au titre de cette Affaire.
 
-13.3 Chaque Partie déclare être couverte, ou s'engage à se couvrir, par une assurance de responsabilité civile professionnelle adaptée à son activité.
-
----
-
-## ARTICLE 14 — DURÉE ET RÉSILIATION
-
-14.1 **Durée.** La présente convention prend effet à sa signature pour une durée d'**un (1) an**. Elle se renouvelle tacitement par périodes d'un an, sauf dénonciation par l'une des Parties par écrit avec un préavis de trois (3) mois.
-
-14.2 **Résiliation pour manquement.** En cas de manquement grave de l'une des Parties, non réparé dans les trente (30) jours suivant une mise en demeure écrite, l'autre Partie peut résilier la convention de plein droit, sous réserve de l'article 11.6.
-
-14.3 **Effets de la fin.** La fin de la convention n'affecte pas les Fiches Affaires en cours, qui se poursuivent jusqu'à leur terme selon leurs conditions, sauf résiliation pour manquement. Les articles 6.6, 9, 10, 11 et 13 survivent à la fin de la convention pour la durée qui y est prévue.
+14.3 Chaque Partie déclare être couverte, ou s'engage à se couvrir, par une assurance de responsabilité civile professionnelle adaptée à son activité.
 
 ---
 
-## ARTICLE 15 — DISPOSITIONS GÉNÉRALES
+## ARTICLE 15 — DURÉE ET RÉSILIATION
 
-15.1 **Intégralité.** La présente convention, ses annexes et les Fiches Affaires signées constituent l'intégralité de l'accord des Parties sur leur objet. En cas de contradiction, la Fiche Affaire prévaut sur la convention pour l'Affaire qu'elle concerne.
+15.1 **Durée.** La présente convention prend effet à sa signature pour une durée d'**un (1) an**. Elle se renouvelle tacitement par périodes d'un an, sauf dénonciation par l'une des Parties par écrit avec un préavis de trois (3) mois.
 
-15.2 **Modification.** Toute modification fait l'objet d'un avenant écrit signé par les deux Parties.
+15.2 **Résiliation pour manquement.** En cas de manquement grave de l'une des Parties, non réparé dans les trente (30) jours suivant une mise en demeure écrite, l'autre Partie peut résilier la convention de plein droit, sous réserve de l'article 11.6.
 
-15.3 **Cession.** Aucune Partie ne peut céder ses droits et obligations sans l'accord écrit de l'autre.
-
-15.4 **Notifications.** Les notifications sont faites par écrit aux adresses indiquées en tête des présentes, ou par courriel avec accusé de réception aux adresses suivantes : Tariq Advisory : [●] ; Partenaire : [●].
-
-15.5 **Nullité partielle.** La nullité d'une clause n'affecte pas les autres. Les Parties la remplacent par une clause valable d'effet économique équivalent.
-
-15.6 **Signature électronique.** Les Parties acceptent la signature électronique de la présente convention et des Fiches Affaires, qui a la même valeur qu'une signature manuscrite.
+15.3 **Effets de la fin.** La fin de la convention n'affecte pas les Fiches Affaires en cours, qui se poursuivent jusqu'à leur terme selon leurs conditions, sauf résiliation pour manquement. Les articles 6.6, 9, 10, 11, 12 et 14 survivent à la fin de la convention pour la durée qui y est prévue.
 
 ---
 
-## ARTICLE 16 — DROIT APPLICABLE ET RÈGLEMENT DES LITIGES
+## ARTICLE 16 — DISPOSITIONS GÉNÉRALES
 
-16.1 La présente convention est régie par le droit [● — à choisir : droit marocain / droit sénégalais et Actes uniformes OHADA / droit français].
+16.1 **Intégralité.** La présente convention, ses annexes et les Fiches Affaires signées constituent l'intégralité de l'accord des Parties sur leur objet. En cas de contradiction, la Fiche Affaire prévaut sur la convention pour l'Affaire qu'elle concerne.
 
-16.2 Les Parties recherchent d'abord une solution amiable. À défaut d'accord dans les trente (30) jours suivant la notification du différend, celui-ci est tranché définitivement par voie d'arbitrage, par un arbitre unique, selon le règlement de [● — à choisir : Cour Commune de Justice et d'Arbitrage (CCJA) de l'OHADA / Centre International de Médiation et d'Arbitrage de Casablanca (CIMAC) / Centre d'Arbitrage, de Médiation et de Conciliation de Dakar (CAMC-D)]. Le siège de l'arbitrage est fixé à [●] et la langue de l'arbitrage est le français.
+16.2 **Modification.** Toute modification fait l'objet d'un avenant écrit signé par les deux Parties.
+
+16.3 **Cession.** Aucune Partie ne peut céder ses droits et obligations sans l'accord écrit de l'autre.
+
+16.4 **Notifications.** Les notifications sont faites par écrit aux adresses indiquées en tête des présentes, ou par courriel avec accusé de réception aux adresses suivantes : Tariq Advisory : [●] ; Partenaire : [●].
+
+16.5 **Nullité partielle.** La nullité d'une clause n'affecte pas les autres. Les Parties la remplacent par une clause valable d'effet économique équivalent.
+
+16.6 **Signature électronique.** Les Parties acceptent la signature électronique de la présente convention et des Fiches Affaires, qui a la même valeur qu'une signature manuscrite.
+
+---
+
+## ARTICLE 17 — DROIT APPLICABLE ET RÈGLEMENT DES LITIGES
+
+17.1 La présente convention est régie par le droit [● — à choisir : droit marocain / droit sénégalais et Actes uniformes OHADA / droit français].
+
+17.2 Les Parties recherchent d'abord une solution amiable. À défaut d'accord dans les trente (30) jours suivant la notification du différend, celui-ci est tranché définitivement par voie d'arbitrage, par un arbitre unique, selon le règlement de [● — à choisir : Cour Commune de Justice et d'Arbitrage (CCJA) de l'OHADA / Centre International de Médiation et d'Arbitrage de Casablanca (CIMAC) / Centre d'Arbitrage, de Médiation et de Conciliation de Dakar (CAMC-D)]. Le siège de l'arbitrage est fixé à [●] et la langue de l'arbitrage est le français.
 
 ---
 
@@ -296,6 +332,8 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 
 **4. Niveau de collaboration** : **Niveau 3 — Co-conseil**, avec application des conditions préférentielles Advisory Accelerator (article 3.2).
 
+**4 bis. Signature du Contrat Client (article 5.1)** : [☐ Tariq Advisory signataire unique, Partenaire nommé dans l'équipe de mission / ☐ Groupement : Tariq Advisory mandataire, [Cabinet du Partenaire] co-traitant]. Dans les deux cas, facturation et encaissement par Tariq Advisory seul.
+
 **5. Répartition des tâches**
 
 | Tâche | Responsable |
@@ -325,7 +363,9 @@ Fait à [●], le [●], en deux (2) exemplaires originaux, un pour chaque Parti
 
 **10. Exclusivité sur l'Affaire** : [Oui / Non]. Durée de l'Affaire : jusqu'au closing ou au [●].
 
-**11. Conditions particulières** : [●].
+**11. Références (article 12)** : formulation autorisée : « [Mission de ● pour ●, conduite par [Cabinet du Partenaire] en co-conseil avec Tariq Advisory] ». Accord du Client pour une citation nominative : [☐ prévu au Contrat Client / ☐ à demander / ☐ référence anonyme]. Attestation de référence remise au Partenaire à la fin de la mission.
+
+**12. Conditions particulières** : [●].
 
 Fait à [●], le [●].
 

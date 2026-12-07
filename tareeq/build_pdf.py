@@ -16,7 +16,7 @@ if plogo:
     MK = f'<img class="mk" src="data:{mime};base64,{base64.b64encode(open(plogo,"rb").read()).decode()}">'
 else:
     MK = '<div class="mkt"><span>MINKA</span><small>ADVISORY</small></div>'
-html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Convention-cadre Tareeq Advisory – Minka Advisory</title>
+html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>{os.environ.get('DOC_TITLE','Convention-cadre Tareeq Advisory – Minka Advisory')}</title>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&family=Noto+Kufi+Arabic:wght@500&display=swap" rel="stylesheet">
 <style>
 @page{{size:A4;margin:22mm 20mm 20mm 20mm}}
@@ -42,7 +42,7 @@ hr{{border:0;border-top:1px solid #E2CDBD;margin:14px 0}}
 p,li{{orphans:3;widows:3}}
 </style></head><body>
 <div class="top"></div>
-<h1>CONVENTION-CADRE DE COLLABORATION<br>ET DE PARTAGE D'HONORAIRES</h1>
-<div class="sub">XELANC FZCO (Tareeq Advisory) — Minka Advisory · Réseau Tareeq Africa Bridge</div>
+<h1>{os.environ.get('DOC_H1',"CONVENTION-CADRE DE COLLABORATION<br>ET DE PARTAGE D'HONORAIRES")}</h1>
+<div class="sub">{os.environ.get('DOC_SUB','XELANC FZCO (Tareeq Advisory) — Minka Advisory · Réseau Tareeq Africa Bridge')}</div>
 {body}</body></html>'''
 open(out, 'w').write(html)

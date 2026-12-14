@@ -43,6 +43,6 @@ p,li{{orphans:3;widows:3}} p{{margin:0 0 11px}} li{{margin-bottom:9px}} li p{{ma
 </style></head><body>
 <div class="top"></div>
 <h1>{os.environ.get('DOC_H1',"CONVENTION-CADRE DE COLLABORATION<br>ET DE PARTAGE D'HONORAIRES")}</h1>
-<div class="sub">{os.environ.get('DOC_SUB','XELANC FZCO (Tareeq Advisory) — Minka Advisory · Réseau Tareeq Africa Bridge')}</div>
+{(lambda v: f'<div class="sub">{v}</div>' if v else '')(os.environ.get('DOC_SUB','XELANC FZCO (Tareeq Advisory) — Minka Advisory · Réseau Tareeq Africa Bridge'))}
 {body}</body></html>'''
 open(out, 'w').write(html)

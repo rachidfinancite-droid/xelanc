@@ -39,7 +39,7 @@ hr{{border:0;border-top:1px solid #E2CDBD;margin:14px 0}}
 .fill{{display:inline-block;min-width:34mm;border-bottom:1px dotted #555;height:1em;vertical-align:baseline}}
 .pb{{break-after:page}}
 .top{{border-top:2px solid #C9612A;margin:4px 0 22px}}
-p,li{{orphans:3;widows:3}}
+p,li{{orphans:3;widows:3}} p{{margin:0 0 11px}} li{{margin-bottom:9px}} li p{{margin:0}}
 </style></head><body>
 <div class="top"></div>
 <h1>{os.environ.get('DOC_H1',"CONVENTION-CADRE DE COLLABORATION<br>ET DE PARTAGE D'HONORAIRES")}</h1>

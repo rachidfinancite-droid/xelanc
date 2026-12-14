@@ -10,6 +10,8 @@ body = subprocess.run(['pandoc', '-f', 'markdown', '-t', 'html', '--wrap=none'],
                       capture_output=True, text=True, check=True).stdout
 body = re.sub(r'<h2([^>]*)>(.*?)</h2>', lambda m: '<h2>' + ' '.join(m.group(2).split()) + '</h2>', body, flags=re.S)
 body = body.replace('[●]', '<span class="fill"></span>')
+# bloc de signature (« Fait à … » + tableau) jamais coupé
+body = re.sub(r'(<p>(?:(?!<p>).)*?</p>\s*(?:<hr />\s*)?<p>Fait à.*?</table>)', r'<div class="sigblk">\1</div>', body, flags=re.S)
 TQ = '''<div class="tq"><svg width="40" height="46" viewBox="0 0 57 66"><path d="M52 62 C 40.2 5.5, 16.7 5.5, 5 5.5" fill="none" stroke="#E2763A" stroke-width="2.6" stroke-linecap="round"/><circle cx="52" cy="62" r="3.8" fill="#E2763A"/><circle cx="5" cy="5.5" r="3.8" fill="#0E2139"/></svg><div class="lw"><span class="l1">TAREEQ</span><span class="l2">ADVISORY</span><span class="lar" lang="ar" dir="rtl">طـــــــــــــريـــــــــــــق</span></div></div>'''
 if plogo:
     mime = 'image/svg+xml' if plogo.endswith('.svg') else 'image/png' if plogo.endswith('.png') else 'image/jpeg'
@@ -37,7 +39,7 @@ table{{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:8.8pt;tex
 th,td{{border:1px solid #D8CBBC;padding:5px 6px;vertical-align:top}} th{{background:#F4EFE6;color:#0E2139}} tr{{break-inside:avoid}}
 hr{{border:0;border-top:1px solid #E2CDBD;margin:14px 0}}
 .fill{{display:inline-block;min-width:34mm;border-bottom:1px dotted #555;height:1em;vertical-align:baseline}}
-.pb{{break-after:page}}
+.pb{{break-after:page}} .sigblk{{break-inside:avoid}} .sigblk tbody tr:last-child td{{height:30mm}}
 .top{{border-top:2px solid #C9612A;margin:4px 0 22px}}
 p,li{{orphans:3;widows:3}} p{{margin:0 0 11px}} li{{margin-bottom:9px}} li p{{margin:0}}
 </style></head><body>
